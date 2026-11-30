@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AVATAR STUDIO</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101018;
+  color: white;
+}
+header {
+  padding: 22px;
+  display: flex;
+  justify-content: space-between;
+  background: #191925;
+  border-bottom: 1px solid #333;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ad8cff;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(140deg,#251b42,#101018);
+}
+h1 {
+  font-size: 43px;
+  margin-bottom: 15px;
+}
+.hero p {
+  color: #bbb;
+  font-size: 17px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  background: #895cf6;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+}
+section {
+  padding: 45px 20px;
+  text-align: center;
+}
+h2 {
+  font-size: 30px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 30px;
+}
+.card {
+  background: #1d1d2b;
+  border: 1px solid #38334d;
+  border-radius: 17px;
+  padding: 30px 20px;
+  width: 250px;
+}
+.card .emoji {
+  font-size: 45px;
+}
+.card p {
+  color: #aaa;
+}
+.order {
+  background: #1d1a30;
+  border-radius: 20px;
+  padding: 35px 20px;
+  max-width: 650px;
+  margin: auto;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #888;
+  border-top: 1px solid #333;
+}
+@media(max-width:500px) {
+  h1 {font-size: 34px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">AVATAR STUDIO</div>
+  <nav><a href="#order">Заказать</a></nav>
+</header>
+
+<div class="hero">
+  <h1>ТВОЯ АВАТАРКА —<br>ТВОЙ СТИЛЬ</h1>
+  <p>Уникальные аватарки для игр и социальных сетей.</p>
+  <a class="btn" href="#order">Заказать аватарку</a>
+</div>
+
+<section>
+  <h2>Наши направления</h2>
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🎮</div>
+      <h3>Игровые аватарки</h3>
+      <p>Для Steam, Discord и игр.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🔥</div>
+      <h3>Хард стиль</h3>
+      <p>Яркий дизайн и эффекты.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💎</div>
+      <h3>Уникальные</h3>
+      <p>Дизайн по твоей идее.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="order">
+  <div class="order">
+    <h2>Хочешь свою аватарку?</h2>
+    <p>Напиши мне в Telegram и расскажи, какой дизайн хочешь!</p>
+    <a class="btn"
+       href="https://t.me/frygaq"
+       target="_blank">
+       ЗАКАЗАТЬ В TELEGRAM
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 AVATAR STUDIO
+</footer>
+
+</body>
+  </html>
+        
